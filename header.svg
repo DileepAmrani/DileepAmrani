@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Dileep Amrani. Web and mobile apps, built and shipped by one person.">
+  <path fill="#7D1128" d="M0 0h1200v360H0z"/>
+  <path fill="#FFC233" d="M890 0h310v360H890z"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="64" y="68" font-size="28" font-weight="700" fill="#FFC233">Dileep Amrani</text>
+    <text x="64" y="312" font-size="24" fill="#F7ECEE">Full-stack developer in Rome</text>
+  </g>
+  <g font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="54" fill="#fff">
+    <text x="64" y="136" textLength="690" lengthAdjust="spacingAndGlyphs">Web and mobile apps,</text>
+    <text x="64" y="198" textLength="535" lengthAdjust="spacingAndGlyphs">built and shipped</text>
+    <text x="64" y="260" textLength="465" lengthAdjust="spacingAndGlyphs">by one person.</text>
+  </g>
+  <g transform="translate(890 -40) scale(.94)">
+    <path fill="#fff" d="M70 100h260v270H70z"/>
+    <path fill="#270A12" d="M70 100h260v36H70z"/>
+    <path fill="#FFC233" d="M86 112h12v12H86z"/>
+    <path fill="#F7ECEE" d="M106 112h12v12h-12z"/>
+    <path fill="#7D1128" d="M94 164h190v22H94zM94 196h130v22H94z"/>
+    <path fill="#F0D5DA" d="M206 244h124v126H206z"/>
+    <rect x="46" y="200" width="128" height="206" rx="16" fill="#270A12"/>
+    <rect x="55" y="210" width="110" height="186" rx="8" fill="#7D1128"/>
+    <path fill="#F7ECEE" d="M67 228h86v54H67z"/>
+    <path fill="#fff" d="M67 296h86v10H67zM67 314h58v10H67z"/>
+    <path fill="#FFC233" d="M67 348h86v30H67z"/>
+  </g>
+</svg>
